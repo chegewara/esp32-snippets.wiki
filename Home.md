@@ -4,4 +4,5 @@
 1. Bluetooth roles
 * [GAP roles](https://github.com/chegewara/esp32-snippets/wiki/GAP-roles)
 * [GATT roles](https://github.com/chegewara/esp32-snippets/wiki/GATT-roles)
-2. 
+2. HID over BLE
+3. MIDI over BLE
