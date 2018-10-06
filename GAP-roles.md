@@ -38,8 +38,8 @@ connectable mode. While a device is only in the Broadcaster, Observer, or the
 Central role the device shall not support the undirected connectable mode.
 
 * broadcaster - device that will only advertise - [simple example](https://gist.github.com/chegewara/9fa7f5df3635e85108f23f4dac04c071) (iBeacon)
-* observer - device that will only scan, but no connect
-* peripheral or slave - device that will advertise and accept incoming connection requests
-* central or master - device that will scan and initialize connection requests
+* observer - device that will only scan, but no connect - [simple example](https://github.com/nkolban/esp32-snippets/blob/master/cpp_utils/tests/BLETests/Arduino/BLE_scan/BLE_scan.ino)
+* peripheral or slave - device that will advertise and accept incoming connection requests, then will act as client or server - [simple example](https://github.com/nkolban/esp32-snippets/blob/master/cpp_utils/tests/BLETests/Arduino/BLE_server/BLE_server.ino)
+* central or master - device that will scan and initialize connection requests, then will act as server or client - [simple example](https://github.com/nkolban/esp32-snippets/blob/master/cpp_utils/tests/BLETests/Arduino/BLE_client/BLE_client.ino)
 
 As for now everything seems to be pretty simple. 
