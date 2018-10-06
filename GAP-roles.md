@@ -37,7 +37,7 @@ While a device is in the Peripheral role the device shall support the undirected
 connectable mode. While a device is only in the Broadcaster, Observer, or the
 Central role the device shall not support the undirected connectable mode.
 
-* broadcaster - device that will only advertise
+* broadcaster - device that will only advertise - [simple example](https://gist.github.com/chegewara/9fa7f5df3635e85108f23f4dac04c071) (iBeacon)
 * observer - device that will only scan, but no connect
 * peripheral or slave - device that will advertise and accept incoming connection requests
 * central or master - device that will scan and initialize connection requests
